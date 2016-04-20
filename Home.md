@@ -1,6 +1,6 @@
 #Booking copycat
 - Description
-- Domain model
+- [Domain model](https://github.com/ozanabuse/wad-project/wiki#domain-model)
 - Views
 - Controllers
 - Services
