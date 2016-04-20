@@ -1,3 +1,11 @@
+#Booking copycat
+- Description
+- Domain model
+- Views
+- Controllers
+- Services
+
+
 ##Domain Model 
 
 - Hibernate, autoincrement PK is inferred if not present, UQ = unique, IDX = index. IB = item based collaborative filtering relevant
