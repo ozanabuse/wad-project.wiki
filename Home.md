@@ -1,10 +1,11 @@
 #Booking copycat
-- Description
+- [Description](https://github.com/ozanabuse/wad-project/wiki#description)
 - [Domain model](https://github.com/ozanabuse/wad-project/wiki#domain-model)
-- Views
-- Controllers
-- Services
+- [Views](https://github.com/ozanabuse/wad-project/wiki#views)
+- [Controllers](https://github.com/ozanabuse/wad-project/wiki#controllers)
+- [Services](https://github.com/ozanabuse/wad-project/wiki#services)
 
+##Description
 
 ##Domain Model 
 
@@ -73,3 +74,9 @@
 - Users_Feedback (business rule, users who have visited same resort can upvote/downvote user feedback) (IB)
  - User (FK, UQ1)
  - Feedback (FK, UQ1)
+
+##Views
+
+##Controllers
+
+##Services
